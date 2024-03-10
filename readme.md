@@ -1,13 +1,13 @@
 # Space-Shooter
 Een Simple 2D shoot'em up spaceshooter with Couchfriends multiplayer.
 
-![Screenshot](http://couchfriends.com/assets/games/5/screenshot001.jpg)
+![Spaceshooter](https://couchfriends.com/src/images/games/spaceshooter.jpg))
 
 ## Install
 `npm install` & `grunt` or open the build/index.html in your browser
 
 ## Play game
-Play the game at [http://couchfriends.com/games/5](http://couchfriends.com/games/5)
+Play the game at [https://couchfriends.com/games.html](https://couchfriends.com/games.html)
 
 ### Special thanks
 * http://millionthvector.blogspot.nl/p/free-sprites.html
